@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0160-intersection-of-two-linked-lists) |
 | [0496-next-greater-element-i](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
