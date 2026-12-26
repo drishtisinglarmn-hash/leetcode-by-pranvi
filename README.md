@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
 | [0844-backspace-string-compare](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
 ## Simulation
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
 | [0496-next-greater-element-i](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
@@ -196,10 +198,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0206-reverse-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
