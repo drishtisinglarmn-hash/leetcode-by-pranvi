@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0155-min-stack) |
+| [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0503-next-greater-element-ii) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
+| [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
 ## Simulation
@@ -203,12 +205,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
