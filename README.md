@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Simulation
 |  |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
