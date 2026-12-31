@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1019-next-greater-node-in-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1019-next-greater-node-in-linked-list) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1552-magnetic-force-between-two-balls) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0901-online-stock-span) |
+| [1019-next-greater-node-in-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0901-online-stock-span) |
+| [1019-next-greater-node-in-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1019-next-greater-node-in-linked-list) |
 ## Data Stream
 |  |
 | ------- |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0876-middle-of-the-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1019-next-greater-node-in-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
