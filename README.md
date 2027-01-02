@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2487-remove-nodes-from-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1019-next-greater-node-in-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2487-remove-nodes-from-linked-list) |
 ## Data Stream
 |  |
 | ------- |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2487-remove-nodes-from-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -265,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/0234-palindrome-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/drishtisinglarmn-hash/leetcode-by-pranvi/tree/master/2487-remove-nodes-from-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
